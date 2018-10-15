@@ -1,4 +1,12 @@
-### WeChatTicket
+## WeChatTicket（微信抢票）交付文档
+#### version 1.0
+#### 编写者（按汉语拼音排序）：
+#### 陈亦捷 Yijie Chen 2016013233
+#### 冯昊 Hao Feng 2016013255
+#### 李帅 Shuai Li 2016013270
+#### 周展平 Zhanping Zhou 2016013253
+
+<br>
 
 #### 一、交付产品
 ![](http://mmbiz.qpic.cn/mmbiz_jpg/niclBsp8wOVqRW53lqWxf0y7ujfEcNFXgUGv5yTmpHGZaYE2aX7Ia5JhWdavibnTxHpLXibVmrjz9ppRWv7bPJDZg/0)
