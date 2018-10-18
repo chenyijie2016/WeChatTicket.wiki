@@ -11,6 +11,12 @@
 ## 一、交付产品
 ![](http://mmbiz.qpic.cn/mmbiz_jpg/niclBsp8wOVqRW53lqWxf0y7ujfEcNFXgUGv5yTmpHGZaYE2aX7Ia5JhWdavibnTxHpLXibVmrjz9ppRWv7bPJDZg/0)
 
+后台页面地址:[http://ticket.wecode-onlinejudge.xyz/a](http://ticket.wecode-onlinejudge.xyz/a)
+
+管理员账号:******
+
+管理员密码:******
+
 ## 二、产品目标
 
 通过一周的开发时间，在助教提供的前后端基本框架之上，完成一个微信抢票平台，至少支持基本的后端管理和核心抢票业务。
