@@ -114,3 +114,5 @@ activity = Activity.objects.get(id=input['id'])
 [Django 并发一致性](https://www.jianshu.com/p/a163a4cae53d)
 
 [Django 单元测试](https://www.jianshu.com/p/b7f9d034c5db)
+
+[持续集成实验总结](https://www.jianshu.com/p/e4dd93c9a4a7)
