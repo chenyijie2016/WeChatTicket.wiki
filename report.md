@@ -224,6 +224,10 @@ buffer-size = 300000
 
 ## 五、系统部署
 
+使用``nginx``+``uwsgi``+``django``的部署方式
+
+- nginx处理静态文件，并转发api路由下的请求到uwsgi服务器
+- uwsgi处理api请求
 
 
 ## 六、过程管理
