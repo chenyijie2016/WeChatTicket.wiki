@@ -43,11 +43,11 @@ activity = Activity.objects.get(id=input['id'])
 
 ###### 实现难点
 
-**1.ImageUpload**
+- ImageUpload
 
 该接口的``self.input['image']``不是与其他接口类似的字符串，而是前端上传图片的**二进制文件**的**数组**，该数组只有一个元素，因此我们需要通过``img=self.input['image']``取出第一个元素，即上传图片的二进制文件，然后通过I/O操作将二进制文件写入到服务器的本地路径。需要注意的是，上传的文件只能保存到硬盘中，不能储存到数据库，否则会引发严重的数据库性能问题。
 
-**2.ActivityMenu**
+- ActivityMenu
 
 在实现该接口的时候，一开始考虑的是将menuIndex作为Activity的一个字段储存到数据库中，然而在询问助教的时候得到了不需要对数据库进行操作的答复。在重新仔细翻阅了项目文档之后，我们在*wechat/views.py*文件中找到了封装在``CustomWeChatView``中的类方法``update_menu``，该方法中调用了一些与微信菜单交互的接口，可获取公众号中显示的菜单，并实现了设置微信菜单中的条目的功能。因此在``ActivityMenu``的``post``方法中直接调用了``CustomWeChatView.update_menu``方法对微信菜单进行设置；而在``get``方法中则参照了``update_menu``中的实现来获取当前菜单中的活动及其位置。
 
