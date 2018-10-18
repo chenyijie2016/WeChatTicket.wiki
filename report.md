@@ -286,7 +286,8 @@ jenkins分为两个构建任务:
 - [持续集成与自动部署配置-Django项目](https://chen-yijie.blogspot.com/2018/10/django.html)
 - [Jmeter与压力测试](https://chen-yijie.blogspot.com/2018/10/jmeter.html)
 - [持续集成实验总结](https://chen-yijie.blogspot.com/2018/10/summary.html)
-(自备梯子,墙内同步在:[https://www.jianshu.com/u/5ed7c3a27f29](https://www.jianshu.com/u/5ed7c3a27f29)-无markdown支持)
+
+(请自备梯子,墙内同步在:[https://www.jianshu.com/u/5ed7c3a27f29](https://www.jianshu.com/u/5ed7c3a27f29)[无markdown支持])
 
 
 冯昊：
