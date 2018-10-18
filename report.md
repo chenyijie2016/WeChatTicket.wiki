@@ -135,14 +135,10 @@ activity = Activity.objects.get(id=input['id'])
 ```
 每一项的关键设置: 
 - ``CSV数据文件设置``:读取用户``open_id``到变量中
-
 - ``线程组``设置合适的并发线程数与Up-time,指定永远循环
-
 - ``HTTP请求``的``消息体数据``直接按上述XML格式填写，用户``open_id``(fromUser)用之前的变量替换即可
-
 - ``HTTP信息头管理器``:设置请求头``Content-type=text/xml``(不知道有没有必要)
-
-- ``BeanShell PostProcessor``填写``prev.setDataEncoding("UTF-8");``，正确设置显示返回数据的编码(参考自[http://blog.51cto.com/ydhome/1864340](http://blog.51cto.com/ydhome/1864340))
+- ``BeanShell PostProcessor``填写``prev.setDataEncoding("UTF-8");``，正确设置显示返回数据的编码
 
 
 
