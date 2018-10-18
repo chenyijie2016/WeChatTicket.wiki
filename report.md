@@ -262,6 +262,35 @@ jenkins分为两个构建任务:
 - 第二个执行部署任务，触发器设置为当上一个构建任务构建稳定(项目单元测试通过)时执行:通过脚步，清除原有的项目部署环境并重建，重启相关服务进程
     
 
+***
+**这样，每一次提交的代码都会进行测试，并且在通过了基本的单元测试流程后会被自动的交付到线上测试环境中，方便微信端与网页端的实际交互测试。并且，由于交付测试脚本的自动化性，之后进行实际部署时也只需要稍微修改遍可以达到持续部署的效果**
+    
+
+## 七、技术博客地址
+
+陈亦捷：
+
+- [bug解决及uwsgi部署Django项目](https://chen-yijie.blogspot.com/2018/10/uwsgi-django.html)
+- [持续集成与自动部署配置-Django项目](https://chen-yijie.blogspot.com/2018/10/django.html)
+- [Jmeter与压力测试](https://chen-yijie.blogspot.com/2018/10/jmeter.html)
+
+(自备梯子,墙内同步在:[https://www.jianshu.com/u/5ed7c3a27f29](https://www.jianshu.com/u/5ed7c3a27f29)-无markdown支持)
+
+
+冯昊：
+
+- [微信公众号第三方配置及接口](https://www.jianshu.com/p/0cdc3f85afa3)
+- [持续集成实验总结](https://www.jianshu.com/p/098e83b351ad)
+
+李帅：
+
+
+
+周展平：
+
+- [Django 并发一致性](https://www.jianshu.com/p/a163a4cae53d)
+- [Django 单元测试](https://www.jianshu.com/p/b7f9d034c5db)
+- [持续集成实验总结](https://www.jianshu.com/p/e4dd93c9a4a7)
 ## 七、技术博客地址
 
 陈亦捷：
