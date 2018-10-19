@@ -294,6 +294,7 @@ jenkins分为两个构建任务:
 冯昊：
 
 - [微信公众号第三方配置及接口](https://www.jianshu.com/p/0cdc3f85afa3)
+- [MVC设计模式](https://www.jianshu.com/p/d90a5942e187)
 - [持续集成实验总结](https://www.jianshu.com/p/098e83b351ad)
 
 李帅：
