@@ -302,6 +302,7 @@ jenkins分为两个构建任务:
 
 - [Django 单元测试](https://www.jianshu.com/p/538ff60285a6)
 - [悲观锁与乐观锁](https://www.jianshu.com/p/7607d7b6926a)
+- [持续集成实验总结](https://www.jianshu.com/p/7607d7b6926a)
 
 
 周展平：
