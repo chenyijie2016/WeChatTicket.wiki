@@ -60,6 +60,8 @@ activity = Activity.objects.get(id=input['id'])
 
 在实现该接口的时候，一开始考虑的是将menuIndex作为Activity的一个字段储存到数据库中，然而在询问助教的时候得到了不需要对数据库进行操作的答复。在重新仔细翻阅了项目文档之后，我们在*wechat/views.py*文件中找到了封装在``CustomWeChatView``中的类方法``update_menu``，该方法中调用了一些与微信菜单交互的接口，可获取公众号中显示的菜单，并实现了设置微信菜单中的条目的功能。因此在``ActivityMenu``的``post``方法中直接调用了``CustomWeChatView.update_menu``方法对微信菜单进行设置；而在``get``方法中则参照了``update_menu``中的实现来获取当前菜单中的活动及其位置。
 
+由于目前点击“抢啥”返回的是右侧抢票列表中对应的内容，因此需要对右侧抢票列表中活动对应ID进行缓存。在`wechat/models.py`中新建一个类`MenuIdList`用于缓存，在get时会检查如果没有缓存则先向微信服务器获取。
+
 
 
 ## 四、测试方案
